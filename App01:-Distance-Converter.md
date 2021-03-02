@@ -35,7 +35,7 @@ The Application should:
 ## Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
 ## Unit Testing (24 Marks)
-(C:\Users\hale1\OneDrive\Pictures\Saved Pictures\VSTests)
+(C:\Users\hale1\OneDrive\Pictures\Saved Pictures\VSTests\FEET_TO_MILES.jpg)
 
 *This screen shot needs replacing by the students own unit testing*
 ## Testing: Black Box (30 Marks)
