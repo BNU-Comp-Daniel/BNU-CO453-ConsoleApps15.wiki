@@ -44,8 +44,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add a message discussing BAME groups and how that could impact the results of the BMI calculation.
+2. Add the World Health Organisation description of the results of the BMI calculator.
+3. Create a mobile app version of the application.
+4. Give the user the ability to type in a number for their choice of unit instead of typing it out.
+5. Create and style a we page version of the app.
