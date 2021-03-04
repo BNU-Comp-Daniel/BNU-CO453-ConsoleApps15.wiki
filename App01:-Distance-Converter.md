@@ -35,7 +35,9 @@ The Application should:
 ## Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
 ## Unit Testing (24 Marks)
-(C:\Users\hale1\OneDrive\Pictures\Saved Pictures\VSTests\FEET_TO_MILES.jpg)
+![Screen Shot](https://github.com/BNU-Comp-Daniel/BNU-CO453-ConsoleApps15/blob/master/Wiki%20Images/FEET_TO_MILES.jpg)
+![Screen Shot](https://github.com/BNU-Comp-Daniel/BNU-CO453-ConsoleApps15/blob/master/Wiki%20Images/METRES_TO_MILES.jpg)
+![Screen Shot](https://github.com/BNU-Comp-Daniel/BNU-CO453-ConsoleApps15/blob/master/Wiki%20Images/MILES_TO_FEET.jpg)
 
 *This screen shot needs replacing by the students own unit testing*
 ## Testing: Black Box (30 Marks)
@@ -63,8 +65,8 @@ The Application should:
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Display error message if user enter invalid text.
+2. Create a web browser page for the app.
+3. Create a mobile app version.
+4. Add more measurement options.
+5. Add an option for the user to be able to select Imperial and Metric measurements.
