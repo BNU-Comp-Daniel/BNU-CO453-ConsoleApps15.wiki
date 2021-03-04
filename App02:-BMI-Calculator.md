@@ -37,6 +37,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 2. Inputting values
 3. Outputting results
 4. Displaying a message to BAME groups*
+
+![Screen Shot](https://github.com/BNU-Comp-Daniel/BNU-CO453-ConsoleApps15/blob/master/Wiki%20Images/App02%20Screenshot.jpg)
+
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
