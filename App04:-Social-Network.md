@@ -24,8 +24,8 @@ The user can:-
 *to be inserted by the student*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Errors with the code that I can't figure out how to fix.
+2. App won't run.
+3. Couldn't figure out the delete post method but I have done it now.
+4. Couldn't figure out the code for the post image but I have now.
+5. Couldn't figure out the code for post message but I have now.
