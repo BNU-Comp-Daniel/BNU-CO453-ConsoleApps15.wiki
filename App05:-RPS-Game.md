@@ -20,6 +20,7 @@ The application should:
 ![Use Case Diagram](https://github.com/BNU-Comp-Daniel/BNU-CO453-ConsoleApps15/blob/master/Wiki%20Images/Use%20Case.png)
 ### UML: Class Diagram (28 Marks)
 *to be inserted by the student*
+![Class Diagram](https://github.com/BNU-Comp-Daniel/BNU-CO453-ConsoleApps15/blob/master/Wiki%20Images/Class%20diagram.png)
 ## Testing
 ### Example Screen Shots of each feature
 ### Black Box Testing
