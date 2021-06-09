@@ -26,8 +26,8 @@ The application should:
 *to be inserted by the student*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. I can't get the game to run.
+2. I could possibly add in extra bonus choices to add more of a twist.
+3. I could add a two player function.
+4. I could maybe add some images.
+5. I could add a function that allows the player to chose how many round to play in a game.
